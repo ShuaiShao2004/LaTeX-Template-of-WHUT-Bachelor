@@ -1,0 +1,33 @@
+\documentclass[fontset=none]{whut-bachelor}
+
+\setCJKmainfont{SIMSUN.TTC}[Path={/Users/shaoshuai/Library/Fonts/}, BoldFont={SIMSUN.TTC}]
+\setCJKsansfont{SIMHEI.TTF}[Path={/Users/shaoshuai/Library/Fonts/}, BoldFont={SIMHEI.TTF}]
+\setCJKfamilyfont{zhsong}{SIMSUN.TTC}[Path={/Users/shaoshuai/Library/Fonts/}, BoldFont={SIMSUN.TTC}]
+\setCJKfamilyfont{zhhei}{SIMHEI.TTF}[Path={/Users/shaoshuai/Library/Fonts/}, BoldFont={SIMHEI.TTF}]
+\providecommand{\songti}{\CJKfamily{zhsong}}
+\providecommand{\heiti}{\CJKfamily{zhhei}}
+
+\title{标题}	%您的论文标题
+\school{学院}	%您的学院
+\class{班级}	%您的专业班级
+\author{姓名}	%您的姓名
+\supervisor{指导老师}	%您的指导老师
+
+\bibliography{ref}	%载入参考文献文件
+
+\begin{document}
+
+\maketitle
+
+\include{body/abstract}
+
+\tableofcontents
+
+\include{body/chapter1}
+\include{body/chapter2}
+
+\printbibliography	%打印参考文献列表
+
+\include{body/acknowledgement}
+
+\end{document}
